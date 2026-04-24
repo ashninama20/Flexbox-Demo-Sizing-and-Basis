@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Demo: Sizing and Basis</title>
+     <link rel="stylesheet" href="CSS.CSS">
+</head>
+<body>
+<div class=" page-container">
+     <header class="header">
+         <div class="container">
+            <h1>Flexbox Sizing & Basis Demo</h1>
+            <p>A responsive webpage layout for students to learn flexbox properties like flex-basis, flex-grow, and flex-shrink.</p>
+         </div>
+     </header>
+      <nav class="nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#HOME">HOME</a></li>
+                <li><a href="#ABOUT">ABOUT</a></li>
+                <li><a href="#services">SERVICE</a></li>
+               <li><a href="#contact">CONTACT</a></li>
+                
+            </ul>
+        </div>
+      </nav>
+      <main  class="main">
+        <div class="container">
+            <div class="content-wrapper">
+                 <aside class="sidebar">
+                     <h2>📖 Learning Resources</h2>
+                         <div class="resource-section">
+                             <h3>🎯 Quick Reference</h3>
+                                   <div class="reference-card">
+                                        <h4>Flex Properties</h4>
+                                            <ul>
+                                                 <li><code>flex-grow</code> - How much to grow</li>
+                                                 <li><code>flex-shrink</code> - How much to shrink</li>
+                                                 <li><code>flex-basis</code> - Initial size</li>
+                                             </ul>
+                                    </div>
+                          </div>
+                          <div class="resource-section">
+                              <h3>🔧 Common Values</h3>
+                                    <div class="values-list">
+                                           <div class="value-item">
+                                               <code>flex:1 </code>
+                                               <span>Equal growth</span>
+                                             </div>
+                                            <div class="value-item">
+                                               <code>flex:0    </code>
+                                               <span>No growth</span>
+                                            </div>
+                                           <div class="value-item">
+                                               <code>flex:auto</code>
+                                                <span>Content-based</span>
+                                            </div>
+                                            <div class="value-item">
+                                               <code>flex:none </code>
+                                               <span>Fixed size</span>
+                                             </div>
+                                    </div>
+            
+                            </div>
+                            <div class="resource-section">
+                                <h3>📝 Practice Steps</h3>
+                                 <ol class="practice-steps">
+                                 <li>Start with Experiment 1</li>
+                                 <li>Try different flex-grow values</li>
+                                 <li>Experiment with flex-basis</li>
+                                 <li>Test flex-shrink behavior</li>
+                                 <li>Complete the challenge!</li>
+                                 </ol>
+                            </div>
+                            <div class="resource-section">
+                                 <h3>🚀 Next Steps</h3>
+                                   <ul>
+                                 <li>Try <code>justify-content</code></li>
+                                 <li>Experiment with <code>align-items</code></li>
+                                 <li>Learn <code>flex-direction</code></li>
+                                 <li>Master <code>flex-wrap</code></li>
+                                   </ul>
+                             </div>
+                 </aside>
+
+
+                  <article class="article">
+                      <h2>🎓 Flexbox Learning Lab</h2>
+                         <div class="instruction-section">
+                             <h3>📚 Learning Objectives</h3>
+                             <p>In this lab, you'll learn how flexbox properties work by experimenting with different values. Follow the instructions below to see how changes affect the layout!</p>
+                         </div>
+                          <div class="experiment-section">
+                              <h3>🧪 Experiment 1: Flex-Grow Property</h3>
+                                 <div class="experiment-instructions">
+                                     <p><strong>Instructions:</strong></p>
+                                       <ol>
+                                          <li>Open the CSS file (<code>css/style.css</code>)</li>
+                                         <li>Find the <code>.box-1</code> class (around line 200)</li>
+                                         <li>Change <code>flex: 1 1 200px</code> to <code>flex: 2 1 200px</code></li>
+                                        <li>Save and refresh the page</li>
+                                         <li>Notice how Box 1 now takes more space!</li>
+                                       </ol>
+                                     <p><strong>What's happening?</strong> The first number (flex-grow) controls how much extra space an item takes. Higher numbers = more space!</p>
+                                 </div>
+                
+                              <div class="demo-boxes experiment-1">
+                                  <div class="box box-1">Box 1 (flex-grow: 1)</div>
+                                 <div class="box box-2">Box 2 (flex-grow: 2)</div>
+                                 <div class="box box-3">Box 3 (flex-grow: 1)</div>
+                              </div>
+                           </div>
+
+                           <div class="experiment-section">
+                              <h3>🧪 Experiment 2: Flex-Basis Property</h3>
+                                  <div class="experiment-instructions">
+                                    <p><strong>Instructions:</strong></p>
+                                       <ol>
+                                         <li>Find the <code>.box-2</code> class</li>
+                                         <li>Change <code>flex: 2 1 100px</code> to <code>flex: 2 1 300px</code></li>
+                                        <li>Save and refresh</li>
+                                        <li>See how Box 2's starting size changed!</li>
+                                      </ol>
+                                     <p><strong>What's happening?</strong> The third number (flex-basis) sets the initial size before growing/shrinking!</p>
+                                 </div>
+                
+                                 <div class="demo-boxes experiment-2">
+                                    <div class="box box-1">Box 1 (flex-basis: 200px)</div>
+                                    <div class="box box-2">Box 2 (flex-basis: 100px)</div>
+                                    <div class="box box-3">Box 3 (flex-basis: auto)</div>
+                                 </div>
+                            </div>
+
+                           <div class="experiment-section">
+                              <h3>🧪 Experiment 3: Flex-Shrink Property</h3>
+                                 <div class="experiment-instructions">
+                                   <p><strong>Instructions:</strong></p>
+                                      <ol>
+                                      <li>Find the <code>.box-3</code> class</li>
+                                      <li>Change <code>flex: 1 1 auto</code> to <code>flex: 1 0 auto</code></li>
+                                      <li>Make the browser window very narrow</li>
+                                     <li>Notice Box 3 doesn't shrink!</li>
+                                      </ol>
+                                   <p><strong>What's happening?</strong> The second number (flex-shrink) controls if an item can get smaller. 0 = won't shrink!</p>
+                                 </div>
+                
+                                <div class="demo-boxes experiment-3">
+                                   <div class="box box-1">Box 1 (flex-shrink: 1)</div>
+                                  <div class="box box-2">Box 2 (flex-shrink: 1)</div>
+                                  <div class="box box-3">Box 3 (flex-shrink: 1)</div>
+                                </div>
+                       </div>
+
+                       <div class="challenge-section">
+                          <h3>🏆 Challenge: Create Your Own Layout</h3>
+                              <div class="challenge-instructions">
+                                <p><strong>Your Mission:</strong> Create a layout where:</p>
+                                  <ul>
+                                     <li>Box 1 takes 40% of the space</li>
+                                     <li>Box 2 takes 30% of the space</li>
+                                     <li>Box 3 takes 30% of the space</li>
+                                     <li>None of the boxes shrink below 150px</li>
+                                </ul>
+                                <p><strong>Hint:</strong> Use <code>flex: [grow] [shrink] [basis]</code> format!</p>
+                               </div>
+                
+                              <div class="demo-boxes challenge-boxes">
+                                 <div class="box challenge-box-1">Challenge Box 1</div>
+                                <div class="box challenge-box-2">Challenge Box 2</div>
+                                <div class="box challenge-box-3">Challenge Box 3</div>
+                              </div>
+                       </div>
+
+                        <div class="tips-section">
+                             <h3>💡 Pro Tips</h3>
+                                <ul>
+                                    <li><strong>flex: 1</strong> = <code>flex: 1 1 0%</code> (grows equally)</li>
+                                    <li><strong>flex: auto</strong> = <code>flex: 1 1 auto</code> (grows based on content)</li>
+                                    <li><strong>flex: none</strong> = <code>flex: 0 0 auto</code> (no growing/shrinking)</li>
+                                  <li><strong>flex: 0</strong> = <code>flex: 0 1 0%</code> (won't grow, can shrink)</li>
+                               </ul>
+                         </div>
+
+                 </article>
+         
+            </div>
+        </div>
+
+    </main>
+    <footer class="footer">
+        <div class="container">
+                <p>&copy; 2025 Flexbox Demo. Built with HTML, CSS, and Flexbox.</p>
+     </div>
+    </footer>
+</div>
+</body>
+</html>
